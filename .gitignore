@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 仮想環境
+.venv/
+venv/
+env/
+.env
+
+# APIキー (絶対にコミットしない)
+.env
+*.env
+!.env.example
+
+# ダウンロード済みタイル・出力ファイル
+output/
+*.glb
+!tests/**/*.glb
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

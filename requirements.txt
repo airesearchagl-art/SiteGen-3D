@@ -1,0 +1,30 @@
+# Google 3D Tiles → ENU 変換ツール 依存関係
+# pip install -r requirements.txt
+
+# HTTP通信
+requests>=2.31.0
+aiohttp>=3.9.5
+aiofiles>=23.2.1
+
+# 数値計算・座標変換
+numpy>=1.26.4
+
+# GLB / glTF 操作
+pygltflib>=1.16.1
+
+# 環境変数管理
+python-dotenv>=1.0.1
+
+# 座標変換ライブラリ (検証・比較用)
+pymap3d>=3.1.0
+
+# 進捗表示
+tqdm>=4.66.0
+
+# メッシュ処理 (頂点マージ・間引き・クリーンアップ)
+trimesh>=4.3.0
+scipy>=1.13.0
+
+# テストフレームワーク
+pytest>=8.2.0
+pytest-asyncio>=0.23.6
